@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Neon Calculator</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+
+<body class="flex items-center justify-center min-h-screen">
+
+  <div class="card-glass p-6 rounded-xl glow-blue-sm" style="width: 320px;">
+
+    <!-- Title -->
+    <h2 class="text-center text-2xl font-bold gradient-blue-green-text mb-4">
+      Neon Calculator
+    </h2>
+
+    <!-- Display -->
+    <div class="mb-2">
+      <div id="history" class="text-right text-sm text-muted mb-2"></div>
+      <input 
+        type="text" 
+        id="screen" 
+        class="input input-lg text-right text-xl font-semibold glow-green-sm"
+        placeholder="0"
+        readonly
+      />
+    </div>
+
+    <!-- Buttons -->
+    <div class="grid grid-cols-4 gap-3 mt-4">
+
+      <!-- Row 1 -->
+      <button class="btn btn-danger">C</button>
+      <button class="btn btn-outline">⌫</button>
+      <button class="btn btn-outline">%</button>
+      <button class="btn btn-neon-blue operator">/</button>
+
+      <!-- Row 2 -->
+      <button class="btn btn-outline">7</button>
+      <button class="btn btn-outline">8</button>
+      <button class="btn btn-outline">9</button>
+      <button class="btn btn-neon-blue operator">*</button>
+
+      <!-- Row 3 -->
+      <button class="btn btn-outline">4</button>
+      <button class="btn btn-outline">5</button>
+      <button class="btn btn-outline">6</button>
+      <button class="btn btn-neon-blue operator">-</button>
+
+      <!-- Row 4 -->
+      <button class="btn btn-outline">1</button>
+      <button class="btn btn-outline">2</button>
+      <button class="btn btn-outline">3</button>
+      <button class="btn btn-neon-blue operator">+</button>
+
+      <!-- Row 5 -->
+      <button class="btn btn-outline col-span-2">0</button>
+      <button class="btn btn-outline">.</button>
+      <button class="btn btn-accent">=</button>
+
+    </div>
+
+  </div>
+
+<script src="/calculator.js"></script>
+</body>
+</html>
